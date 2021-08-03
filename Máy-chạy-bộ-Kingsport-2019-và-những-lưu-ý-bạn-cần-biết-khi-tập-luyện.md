@@ -49,7 +49,7 @@ p dir="ltr" style="text-align:justify"><em>Tập luyện chạy bộ đúng các
 
 <h2 dir="ltr" style="text-align:justify"><strong>Lời kết</strong></h2>
 
-<p dir="ltr" style="text-align:justify"><strong><span style="font-size:10pt">Xem Webfollow: </span><span style="color:rgb(17, 85, 204); font-size:10pt"><a class="in-cell-link" href="https://maychaybotainha.webflow.io/blog/dia-chi-ban-may-chay-bo-tai-ha-noi" target="_blank"> có nên mua máy chạy bộ cơ</a></span></strong></p>
+<p dir="ltr" style="text-align:justify"><strong><span style="font-size:10pt">Xem Webfollow: </span><span style="color:rgb(17, 85, 204); font-size:10pt"><a class="in-cell-link" href="https://maychaybotainha.webflow.io/blog/may-chay-bo-co-co-tot-khong" target="_blank"> có nên mua máy chạy bộ cơ</a></span></strong></p>
 
 <p dir="ltr" style="text-align:justify"><strong>Máy chạy bộ Kingsport 2019</strong><span style="background-color:transparent; color:rgb(0, 0, 0); font-family:times new roman; font-size:14pt"> được biết đến với rất nhiều ưu điểm nổi bật khác nhau nhằm đảm bảo quá trình tập luyện của người dùng luôn được suôn sẻ và hiệu quả nhất. Nếu bạn yêu thích dòng máy chạy này thì có thể liên hệ ngay với Thể thao Tài Phát để được tư vấn và mua với giá ưu đãi nhất nhé!</span></p>
 
